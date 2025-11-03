@@ -1,0 +1,484 @@
+/* Jester's CSS Template
+Inspired by Katie's (#106445) Template
+Cave Replacement Code by Bobcat (#79288)
+Colored Panel Bars by Tserin (#2230)
+Firefox-Compatible Code by Atticus (#198107)
+Thank you to Katie, for encouraging me and supporting me */
+
+/* FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Caudex&display=swap');
+
+body {
+	font-family: 'Caudex', serif;
+}
+
+.topbar {
+	font-family: 'Caudex', serif;
+}
+
+.navbar {
+	font-family: 'Caudex', serif;
+}
+
+
+/* HEADERS */
+
+h1 {
+	color: #2e5984 !important;
+	font-size: 72px;
+	text-align: center !important;
+	text-transform: uppercase !important;
+	font-family: 'Caudex', serif;
+}
+
+h2 {
+	color: #b3e0f2 !important;
+	font-size: 24px;
+}
+
+h3 {
+	color: #2e5984 !important;
+	font-size: 18px;
+}
+
+/* LINKS */
+
+a:link,
+a:visited {
+	color: #2e5984 !important;
+	background: none !important;
+}
+
+a:hover {
+	color: #b3e0f2 !important;
+}
+
+/* BACKGROUNDS */
+
+@media screen and (min-width: 601px) {
+	body {
+		background: url('https://i.ibb.co/YwR8Twb/zach-kessinger-Gp-M0jf-PX6gc-unsplash.jpg') center center fixed;
+		background-size: 100%;
+		color: #2e5984);
+	}
+}
+
+@media screen and (max-width: 600px) {
+	body {
+		background: #2e5984;
+		background-size: cover;
+		color: #b3e0f2;
+	}
+}
+
+/* MAIN PANEL */
+
+.container.main {
+	background: rgba(179, 224, 242, 0.4);
+	border: none;
+	box-shadow: none;
+	border-radius: 5px;
+}
+
+.col-md-9 {
+	background: none;
+}
+
+/* TOPBAR, NAVBAR, & BREADCRUMB */
+
+.topbar {
+	background: #b3e0f2 !important;
+	color: #2e5984 !important;
+	border: 1px solid #b3e0f2 !important;
+	border-top: none !important;
+	border-radius: 5px !important;
+	border-top-left-radius: 0px !important;
+	border-top-right-radius: 0px !important;
+}
+
+.navbar {
+	background: #2e5984 !important;
+	color: #2e5984 !important;
+	border: none !important;
+	border-radius: 5px !important;
+	border-bottom-left-radius: 0px !important;
+	border-bottom-left-radius: 0px !important;
+}
+
+.navbar li a {
+	color: #b3e0f2 !important;
+}
+
+.navbar li a:hover {
+	background: #2e5984 !important;
+	color: #b3e0f2 !important;
+}
+
+.breadcrumb {
+	background: #2e5984 !important;
+	color: #b3e0f2 !important;
+	border: 1px solid #b3e0f2 !important;
+	border-radius: 3px !important;
+}
+
+.breadcrumb .active {
+	color: #b3e0f2;
+}
+
+.breadcrumb a,
+.breadcrumb a:hover {
+	color: #b3e0f2 !important;
+}
+
+/* ALERTS */
+
+.alert,
+.alert-warning,
+.alert-danger,
+.alert-success {
+	background: #5fa8d3 !important;
+	color: #2e5984 !important;
+	border: 1px solid #b3e0f2 !important;
+	border-radius: 5px !important;
+}
+
+.alert a,
+.alert-warning a,
+.alert-success a,
+.alert-danger a,
+.alert a:hover,
+.alert-warning a:hover,
+.alert-danger a:hover,
+.alert-success a:hover {
+	color: #b3e0f2 !important;
+}
+
+/* FAPA, KING DYNASTY, ETC. */
+
+.feature {
+	background: #2e5984 !important;
+	color: #b3e0f2 !important;
+	border: 1px solid #b3e0f2 !important;
+	border-radius: 5px !important;
+}
+
+.feature,
+div.left {
+	background: #2e5984 !important;
+	color: #b3e0f2 !important;
+	border: 1px solid #b3e0f2 !important;
+	border-radius: 5px !important;
+}
+
+/* SIDE PANELS */
+
+.panel {
+	background: #b3e0f2 !important;
+	color: #2e5984 !important;
+	border: 1px solid #b3e0f2 !important;
+	border-radius: 5px !important;
+	box-shadow: none !important;
+}
+
+.progress {
+	background: #b3e0f2 !important;
+	color: #b3e0f2 !important;
+	border-radius: 2px !important;
+}
+
+.progress div {
+	color: #2e5984 !important;
+}
+
+.progress-bar {
+	background: #5fa8d3 !important;
+	border-radius: 2px !important;
+}
+
+/* CHAT */
+
+.s-chat-message:nth-child(even),
+.s-chat-message:nth-child(odd) {
+	background: #b3e0f2 !important;
+	border: none !important;
+}
+
+.s-chat-message__pinned {
+	background: #2e5984 !important;
+	color: #2e5984 !important;
+	border: none !important;
+}
+
+.s-chat-message_timestamp {
+	color: #2e5984 !important;
+}
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+button#label_currentChannel {
+	border: none !important;
+	background: #2e5984 !important;
+}
+
+input#btnToggleSidebarChat {
+	background: none !important;
+}
+
+/* LION INFO */
+
+.table {
+	background: rgba(179, 224, 242, 0.4);
+	border: none !important;
+	border-collapse: separate;
+	border-radius: 5px;
+}
+
+.top,
+.bottom,
+th {
+	background: #5fa8d3 !important;
+	color: #b3e0f2 !important;
+	border: 1px solid #2e5984 !important;
+	border-radius: 5px !important;
+}
+
+th a,
+th a:hover {
+	color: #b3e0f2 !important;
+}
+
+.bottom {
+	border-top-left-radius: 0px !important;
+	border-top-right-radius: 0px !important;
+}
+
+.top {
+	border-bottom-left-radius: 0px !important;
+	border-bottom-right-radius: 0px !important;
+}
+
+.top a,
+.bottom a,
+.top a:hover,
+.bottom a:hover,
+.top a:visited,
+.bottom a:visited {
+	color: #b3e0f2 !important;
+}
+
+.table .left {
+	background: #2e5984;
+	border-radius: 0px !important;
+}
+
+.inner-table .left {
+	background: #b3e0f2 !important;
+	border-radius: 3px !important;
+	border-top-right-radius: 0px !important;
+	border-bottom-right-radius: 0px !important;
+}
+
+.inner-table .right {
+	background: #5fa8d3 !important;
+	border-radius: 3px !important;
+	color: #2e5984 !important;
+	border-top-left-radius: 0px !important;
+	border-bottom-left-radius: 0px !important;
+}
+
+.right_odd {
+	background: none !important;
+}
+
+.inner-table .right a {
+	color: #2e5984 !important;
+}
+
+/* ACCOUNT OPTIONS */
+
+.item-header {
+	background: #b3e0f2 !important;
+	color: #b3e0f2 !important;
+}
+
+.item {
+	background: #D3D9BF !important;
+	border: none !important;
+}
+
+/* TEXT BOXES & BUTTONS */
+
+input,
+textarea,
+select,
+button.button {
+	background: #2e5984 !important;
+	color: #D3D9BF !important;
+	border: 1px solid #D3D9BF !important;
+	border-radius: 3px !important;
+	text-shadow: none !important;
+}
+
+/* CAVE NAMES */
+
+.cave-grid,
+.mound-grid {
+	background: #2e5984 !important;
+	color: #5fa8d3 !important;
+	border: 1px solid #594C47 !important;
+	border-radius: 5px !important;
+}
+
+
+/* SCROLL BOXES */
+
+::-webkit-scrollbar {
+	width: 7px;
+	height: 7px;
+}
+
+::-webkit-scrollbar-track {
+	background: #5fa8d3;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #2e5984;
+}
+
+/* CREDIT */
+
+.breadcrumb::after {
+	content: "css by juno (#211435)";
+	color: #5fa8d3;
+	position: absolute;
+	right: 13%;
+	z-index: 100;
+}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+	.breadcrumb::after {
+		right: 20%;
+	}
+}
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+	.breadcrumb::after {
+		right: 20%;
+	}
+}
+
+@media only screen and (max-width: 767px) {
+	.breadcrumb::after {
+		right: 22%;
+	}
+}
+
+/* EXTRAS - ADD/REMOVE BASED ON COMMISSION */
+
+/* BOXES */
+
+.boxcontainer {
+	background: none;
+	height: 75px;
+	padding: 0px;
+	display: block;
+	justify-content: center;
+	transition: 2s
+}
+
+.boxcontainer:hover {
+	height: 150px;
+}
+
+.Box1 {
+	float: left;
+	background: #HEX !important;
+	color: #HEX !important;
+	border: none !important;
+	border-radius: 0px !important;
+	padding: 5px;
+	float: left;
+	height: 75px;
+	width: 65%;
+	overflow: hidden;
+	margin-bottom: 10px;
+	transition: 1s
+}
+
+.Box1:hover {
+	overflow-y: auto;
+	height: 150px;
+}
+
+.Box2 {
+	float: right;
+	background: #HEX !important;
+	color: #HEX !important;
+	border: none !important;
+	border-radius: 0px !important;
+	padding: 5px;
+	float: right;
+	height: 75px;
+	width: 30%;
+	overflow: hidden;
+	margin-bottom: 10px;
+	transition: 1s
+}
+
+.Box2:hover {
+	overflow-y: auto;
+	height: 150px;
+}
+
+.Box3 {
+	float: right;
+	background: #HEX !important;
+	color: #HEX !important;
+	border: none !important;
+	border-radius: 0px !important;
+	padding: 5px;
+	float: right;
+	height: 75px;
+	width: 100%;
+	overflow: hidden;
+	margin-bottom: 10px;
+	transition: 1s
+}
+
+.Box3:hover {
+	overflow-y: auto;
+	height: 150px;
+}
+
+
+/* LION AND USER AVATAR OPACITY */
+
+div#lion_image {
+	opacity: 0.8;
+	border-radius: 50%;
+	overflow: hidden;
+}
+
+table#player img {
+	opacity: 0.8;
+	border-radius: 50%;
+}
+
+/* LIODEN LOGO REPLACER */
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	display: none;
+}
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
+	content: url('https://static.lioden.com/images/items/Other/agingstone.png');
+}
+
+.footer a:link,
+.footer a:visited,
+.footer a:active {
+	border-bottom: none !important;
+}
